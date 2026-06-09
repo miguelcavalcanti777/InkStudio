@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnVoltar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Voltar"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agendamento"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escolha o estilo da tatuagem:"
+            android:layout_marginTop="20dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgEstilo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbBlackwork"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Blackwork"/>
+
+            <RadioButton
+                android:id="@+id/rbFineLine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fine Line"/>
+
+            <RadioButton
+                android:id="@+id/rbRealismo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Realismo"/>
+
+            <RadioButton
+                android:id="@+id/rbOldSchool"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Old School"/>
+
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/etData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Data (dd/mm/aaaa)"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etHorario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Horário (14:00)"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/etDescricao"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="top"
+            android:hint="Descreva sua tatuagem"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnImagem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ANEXAR IMAGEM"/>
+
+        <ImageView
+            android:id="@+id/imgTattoo"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"/>
+
+        <Button
+            android:id="@+id/btnConfirmar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONFIRMAR AGENDAMENTO"/>
+
+    </LinearLayout>
+
+</ScrollView>
